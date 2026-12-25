@@ -31,7 +31,7 @@ Location,Observed,Day_Forecast,Night_Forecast,Next_Day_Forecast,Next_Night_Forec
 "Calgary, ab, Canada",Low Risk,5.0,4.0,5.0,4.0,51.0447331,-114.0718831,Moderate (4-6),Calgary
 "Cold Lake, ab, Canada",Low Risk,2.0,2.0,3.0,2.0,54.464249,-110.1731779,Low (1-3),Cold Lake
 "Drayton Valley, ab, Canada",Low Risk,2.0,2.0,2.0,2.0,53.2214945,-114.976746,Low (1-3),Drayton Valley
-"Edmonton, ab, Canada",Moderate Risk,4.0,3.0,4.0,3.0,53.5460983,-113.4937266,Moderate (4-6),Edmonton
+"Edmonton, ab, Canada",Low Risk,4.0,3.0,4.0,3.0,53.5460983,-113.4937266,Moderate (4-6),Edmonton
 "Edson, ab, Canada",Low Risk,3.0,3.0,3.0,3.0,53.585422,-116.4337219,Low (1-3),Edson
 "Fort Chipewyan, ab, Canada",Low Risk,2.0,2.0,2.0,2.0,58.7133284,-111.1574916,Low (1-3),Fort Chipewyan
 "Fort McKay, ab, Canada",Low Risk,2.0,2.0,2.0,2.0,57.186758,-111.636785,Low (1-3),Fort McKay
@@ -45,7 +45,7 @@ Location,Observed,Day_Forecast,Night_Forecast,Next_Day_Forecast,Next_Night_Forec
 "Medicine Hat, ab, Canada",Low Risk,2.0,2.0,2.0,2.0,50.0290218,-110.7031976,Low (1-3),Medicine Hat
 "Red Deer, ab, Canada",Low Risk,4.0,2.0,3.0,3.0,52.2690328,-113.8114955,Moderate (4-6),Red Deer
 "St. Albert, ab, Canada",Low Risk,4.0,3.0,4.0,3.0,53.6539037,-113.6292701,Moderate (4-6),St. Albert
-"Strathcona County, ab, Canada",Moderate Risk,4.0,3.0,4.0,3.0,53.5326776,-113.1553199,Moderate (4-6),Strathcona County
+"Strathcona County, ab, Canada",Low Risk,4.0,3.0,4.0,3.0,53.5326776,-113.1553199,Moderate (4-6),Strathcona County
 "Sturgeon County, ab, Canada",Low Risk,3.0,2.0,2.0,2.0,53.81567,-113.562732,Low (1-3),Sturgeon County
 "Wood Buffalo - south, ab, Canada",Low Risk,2.0,2.0,2.0,2.0,57.6066083,-111.6495855,Low (1-3),Wood Buffalo - south
 "Buffalo Narrows, sk, Canada",Low Risk,2.0,2.0,2.0,2.0,55.8628398,-108.4794604,Low (1-3),Buffalo Narrows
@@ -119,10 +119,10 @@ Location,Observed,Day_Forecast,Night_Forecast,Next_Day_Forecast,Next_Night_Forec
 "Charlottetown, pe, Canada",Low Risk,2.0,2.0,2.0,2.0,46.23824,-63.1310704,Low (1-3),Charlottetown
 "St. Peters Bay, pe, Canada",,2.0,2.0,2.0,2.0,46.4174453,-62.5810333,Low (1-3),St. Peters Bay
 "Summerside (Wellington), pe, Canada",Low Risk,2.0,2.0,2.0,2.0,46.4538293,-63.9995297,Low (1-3),Summerside (Wellington)
-"Burin, nl, Canada",Low Risk,2.0,3.0,3.0,3.0,47.0777517,-55.1762977,Low (1-3),Burin
+"Burin, nl, Canada",Low Risk,3.0,3.0,2.0,2.0,47.0777517,-55.1762977,Low (1-3),Burin
 "Corner Brook, nl, Canada",,2.0,2.0,2.0,2.0,48.9523316,-57.9460401,Low (1-3),Corner Brook
 "Grand Falls-Windsor, nl, Canada",Low Risk,2.0,2.0,2.0,2.0,48.9279047,-55.6598977,Low (1-3),Grand Falls-Windsor
-"Labrador City, nl, Canada",Low Risk,2.0,3.0,2.0,2.0,52.9383852,-66.9153137,Low (1-3),Labrador City
+"Labrador City, nl, Canada",Low Risk,2.0,2.0,2.0,2.0,52.9383852,-66.9153137,Low (1-3),Labrador City
 "St. John's, nl, Canada",Low Risk,2.0,2.0,2.0,2.0,47.5556097,-52.7452511,Low (1-3),St. John's
 "Whitehorse, yt, Canada",,2.0,2.0,2.0,2.0,60.7197137,-135.0522761,Low (1-3),Whitehorse
 "Fort Simpson, nt, Canada",,1.0,2.0,2.0,2.0,61.86330512,-121.3537357,Low (1-3),Fort Simpson
